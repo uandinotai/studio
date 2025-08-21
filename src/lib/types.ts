@@ -25,3 +25,12 @@ export type Match = {
   lastMessageTimestamp: Date;
   unreadCount: number;
 };
+
+export type Post = {
+    id: string;
+    author: User;
+    content: string;
+    timestamp: Date;
+    likes: number;
+    comments: number;
+};

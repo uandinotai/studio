@@ -49,3 +49,23 @@ export async function getIcebreakerAction(values: z.infer<typeof icebreakerSchem
         return { error: "Failed to generate an icebreaker. Please try again." };
     }
 }
+
+const postSchema = z.object({
+    content: z.string().min(1).max(280),
+});
+
+export async function createPostAction(values: z.infer<typeof postSchema>) {
+    const validatedFields = postSchema.safeParse(values);
+
+    if (!validatedFields.success) {
+        return { error: "Invalid input." };
+    }
+
+    // In a real app, you would save this to a database
+    console.log("New post created:", validatedFields.data.content);
+    
+    // Simulate async operation
+    await new Promise(resolve => setTimeout(resolve, 1000));
+
+    return { success: "Post created!" };
+}

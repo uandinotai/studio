@@ -16,6 +16,7 @@ import {
   Gem,
   Heart,
   MessageSquare,
+  Newspaper,
   User as UserIcon,
 } from 'lucide-react';
 import Link from 'next/link';
@@ -26,6 +27,7 @@ import { GeminiMascot } from './gemini-mascot';
 
 const menuItems = [
   { href: '/browse', label: 'Browse', icon: Flame },
+  { href: '/feed', label: 'Feed', icon: Newspaper },
   { href: '/matches', label: 'Matches', icon: MessageSquare },
   { href: '/premium', label: 'Get Premium', icon: Gem },
   { href: '/profile', label: 'My Profile', icon: UserIcon },

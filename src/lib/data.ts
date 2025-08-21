@@ -1,4 +1,4 @@
-import type { User, Match } from './types';
+import type { User, Match, Post } from './types';
 
 export const currentUser: User = {
   id: 'currentUser',
@@ -110,3 +110,30 @@ export const matches: Match[] = [
     ],
   },
 ];
+
+export const posts: Post[] = [
+    {
+        id: 'post1',
+        author: users[1],
+        content: `Just had the most amazing climb at The Gunks this weekend! The weather was perfect. Feeling so refreshed and ready for the week. #climbing #outdoors #adventure`,
+        timestamp: new Date(new Date().getTime() - 3 * 60 * 60 * 1000), // 3 hours ago
+        likes: 42,
+        comments: 8,
+    },
+    {
+        id: 'post2',
+        author: users[0],
+        content: `Spent the afternoon at the MoMA. The new exhibition is absolutely breathtaking. Feeling so inspired! If you're an art lover, you have to check it out.`,
+        timestamp: new Date(new Date().getTime() - 1.5 * 24 * 60 * 60 * 1000), // 1.5 days ago
+        likes: 128,
+        comments: 15,
+    },
+    {
+        id: 'post3',
+        author: users[4],
+        content: `Found the cutest little vintage shop in the East Village today! Scored a beautiful 1950s dress. Can't wait to wear it out.`,
+        timestamp: new Date(new Date().getTime() - 2 * 24 * 60 * 60 * 1000), // 2 days ago
+        likes: 76,
+        comments: 5,
+    }
+]
