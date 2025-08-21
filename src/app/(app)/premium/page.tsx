@@ -38,6 +38,18 @@ const premiumFeatures = [
     }
 ]
 
+const PaymentMethods = () => (
+    <div className="flex flex-col items-center">
+        <p className="text-sm text-muted-foreground mb-2">We accept:</p>
+        <div className="flex items-center gap-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-foreground"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-foreground"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="21.17" x2="12" y1="8" y2="8"/><line x1="3.95" x2="8.54" y1="6.06" y2="14"/><line x1="10.88" x2="15.46" y1="21.94" y2="14"/></svg>
+             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="32" height="32" className="fill-current text-foreground"><title>Google Pay</title><path d="M20.322 7.306a2.955 2.955 0 0 0-1.25-2.063 3.111 3.111 0 0 0-2.316-.603H7.242l-.01 0a2.95 2.95 0 0 0-2.146.883 3.036 3.036 0 0 0-.882 2.156v8.642a2.95 2.95 0 0 0 .882 2.146 3.036 3.036 0 0 0 2.146.882h8.504a3.02 3.02 0 0 0 2.21-.863 2.97 2.97 0 0 0 .9-2.193v-1.42l-.001-.004v-4.99a2.924 2.924 0 0 0-.882-2.146zm-2.146 7.828a1.517 1.517 0 0 1-1.073.442H7.242a1.474 1.474 0 0 1-1.073-.442 1.517 1.517 0 0 1-.442-1.073v-7.569c0-.408.163-.79.442-1.073a1.474 1.474 0 0 1 1.073-.442h9.524a1.517 1.517 0 0 1 1.073.442c.28.28.442.665.442 1.073zM14.63 12a2.63 2.63 0 1 1-5.26 0 2.63 2.63 0 0 1 5.26 0z"/></svg>
+        </div>
+    </div>
+);
+
+
 export default function PremiumPage() {
   return (
     <div className="flex flex-col items-center p-4 md:p-8 min-h-full bg-gradient-to-br from-background via-background to-accent/10 overflow-y-auto">
@@ -92,6 +104,9 @@ export default function PremiumPage() {
                         <Gem className="ml-2 h-5 w-5 group-hover:animate-ping" />
                     </Button>
                     <p className="text-xs text-muted-foreground mt-4">Recurring billing. Cancel anytime.</p>
+                    <div className="mt-6 w-full border-t pt-4">
+                       <PaymentMethods />
+                    </div>
                 </CardFooter>
             </Card>
         </div>
